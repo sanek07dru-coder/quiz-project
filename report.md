@@ -53,59 +53,20 @@ https://github.com/<username-A>/quiz-project
 
 ## 7. Скриншоты
 
-1. Граф коммитов (`git log --graph`):
+1. **Граф коммитов (`git log --graph`):**
+   ![Граф коммитов](screenshots/01-graph.png)
 
-```
-* a8c155d (HEAD -> main) chore: remove placeholder files
-*   fed3489 merge: resolve conflict in README authors section
-|\  
-| * 16a753e (conflict/b) docs(readme): clarify role of student B
-* |   268b37c Merge pull request #4 from student-a/conflict/a
-|\ \  
-| |/  
-|/|   
-| * cce94d7 (conflict/a) docs(readme): clarify role of student A
-|/  
-*   658f48f Merge pull request #3 from student-a/feature/q5-q6
-|\  
-| * 63fbe1a feat(questions): add q5, q6 and answer key
-* |   7a71dbc Merge pull request #2 from student-a/feature/q3-q4
-|\ \  
-| * | f8b4d41 feat(questions): add q3 and q4 with answers
-| |/  
-* |   3243b9f Merge pull request #1 from student-a/feature/q1-q2
-|\ \  
-| |/  
-|/|   
-| * b6411b2 feat(questions): add q1 and q2 with answers
-|/  
-* 2e71da2 chore: init project structure and README
-* f9a3671 Initial commit
-```
+2. **Список Pull Requests:**
+   ![Список Pull Requests](screenshots/02-prs.png)
 
-2. Список Pull Requests — *вставить скриншот*
-3. Момент конфликта (маркеры в README):
+3. **Момент конфликта (предупреждение в PR и маркеры в README.md):**
+   ![Конфликт в Pull Request](screenshots/03-conflict.png)
+   ![Маркеры конфликта в файле](screenshots/03.1-conflict.png)
 
-```
-<<<<<<< HEAD
-- Студент A — Team Lead и координатор PR (вопросы 1–2)
-=======
-- Студент B — разработчик вопросов 3–4
->>>>>>> conflict/b
-```
-
-4. Успешный merge — *вставить скриншот*
-
-## 8. Возникшие трудности и их решение
-
-- **Конфликт слияния в README.md** — A и B изменили одну и ту же строку. Решение: открыть файл,
-  объединить обе правки, удалить маркеры `<<<<<<<`, `=======`, `>>>>>>>`, выполнить
-  `git add` и `git commit`.
-- **Ошибка 403 при push** — участник не принял приглашение в Collaborators. Решение: принять
-  приглашение на GitHub.
-- **Ветка от устаревшего main** — решается командой `git pull origin main` перед `git checkout -b`.
-
-## 9. Выводы
+4. **Успешный merge после разрешения конфликта:**
+   ![Разрешение и слияние конфликта](screenshots/04-merge.png)
+   ![Итоговый статус Merged](screenshots/04.1-merge.png)
+##  Выводы
 
 Команда освоила совместную работу в Git: каждый участник работал в своей ветке, изменения
 попадали в main только через Pull Requests после ревью. Получен практический опыт разрешения
